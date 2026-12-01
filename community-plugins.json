@@ -3,5 +3,5 @@
   "name": "Base64 Image Block",
   "author": "AOI0610",
   "description": "Insert images as base64-img code blocks with preview, lightbox zoom, delete, and download controls.",
-  "repo": "AOI0610/obsidian-base64-image-block"
+  "repo": "SunHeeLim/obsidian-base64-image-block"
 }
