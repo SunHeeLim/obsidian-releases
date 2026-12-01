@@ -1,0 +1,10 @@
+{
+  "id": "base64-image-block",
+  "name": "Base64 Image Block",
+  "version": "1.0.0",
+  "minAppVersion": "1.4.0",
+  "description": "이미지를 Base64 코드 블록으로 삽입하고 하단 버튼으로 이미지 파일을 다운로드합니다.",
+  "author": "AOI0610",
+  "authorUrl": "https://github.com/SunHeeLim/obsidian-base64-image-block",
+  "isDesktopOnly": false
+}
